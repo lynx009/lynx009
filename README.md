@@ -7,13 +7,13 @@
 
 student
 
-[Interest](#interest) · [Open source](#open-source)
+[Interests](#interests) · [Open source](#open-source)
 
-## Interest
+## Interests
 
-**Agent** · `Harness` · `Multi-agent` · `Evals`
+`Harness` · `Multi-agent` · `Evals`
 
-**System** · `System Design` · `Observability`
+`System Design` · `Observability`
 
 ## Open source
 
