@@ -5,17 +5,13 @@
 
 # Hi, I'm lynx009.
 
-I'm a student.
+student
 
-[AI agents](#ai-agents) · [Architecture](#architecture) · [Open source](#open-source)
+[AI Agents & System](#ai-agents--system) · [Open source](#open-source)
 
-## AI agents
+## AI Agents & System
 
-`Harness` · `Multi-agent` · `Evals`
-
-## Architecture
-
-`System Design` · `Observability`
+`Harness` · `Multi-agent` · `Evals` · `System Design` · `Observability`
 
 ## Open source
 
@@ -30,3 +26,5 @@ An open-source monitoring and alerting platform for applications, databases, and
 ---
 
 <sub>lynx009 / Code, ideas, and room to explore.</sub>
+
+[bli065709@gmail.com](mailto:bli065709@gmail.com)
