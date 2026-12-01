@@ -5,13 +5,17 @@
 
 # Hi, I'm lynx009.
 
-I'm a student who mainly uses **Java, Python, and Go**. I'm interested in **AI agents** — how they collaborate with one another, how they help people complete tasks, and how ideas about agents can be turned into useful applications.
+I'm a student.
 
-[AI agents](#ai-agents) · [Open source](#open-source) · [Say hello](#say-hello)
+[AI agents](#ai-agents) · [Architecture](#architecture) · [Open source](#open-source)
 
 ## AI agents
 
-`Multi-agent collaboration` · `Agent harnesses` · `Context engineering` · `Agent evaluation` · `MCP`
+`Harness` · `Multi-agent` · `Evals`
+
+## Architecture
+
+`System Design` · `Observability`
 
 ## Open source
 
@@ -22,10 +26,6 @@ PMC member & contributor
 An open-source monitoring and alerting platform for applications, databases, and infrastructure.
 
 [Website & docs ↗](https://hertzbeat.apache.org/)
-
-## Say hello
-
-Email: [bli065709@gmail.com](mailto:bli065709@gmail.com).
 
 ---
 
