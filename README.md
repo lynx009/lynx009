@@ -5,15 +5,13 @@
 
 # Hi, I'm lynx009.
 
-student
+Student · <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mail-dark.svg"><img src="./assets/mail.svg" alt="Email" width="14" height="14" align="absmiddle"></picture> [bli065709@gmail.com](mailto:bli065709@gmail.com)
 
 [Interests](#interests) · [Open source](#open-source)
 
 ## Interests
 
-`Harness` · `Multi-agent` · `Evals`
-
-`System Design` · `Observability`
+`Agent Harness` · `Multi-agent` · `Evals` &nbsp;|&nbsp; `System Design` · `Observability`
 
 ## Open source
 
