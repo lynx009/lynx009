@@ -7,11 +7,13 @@
 
 student
 
-[AI Agents & System](#ai-agents--system) · [Open source](#open-source)
+[Interest](#interest) · [Open source](#open-source)
 
-## AI Agents & System
+## Interest
 
-`Harness` · `Multi-agent` · `Evals` · `System Design` · `Observability`
+**Agent** · `Harness` · `Multi-agent` · `Evals`
+
+**System** · `System Design` · `Observability`
 
 ## Open source
 
@@ -26,5 +28,3 @@ An open-source monitoring and alerting platform for applications, databases, and
 ---
 
 <sub>lynx009 / Code, ideas, and room to explore.</sub>
-
-[bli065709@gmail.com](mailto:bli065709@gmail.com)
