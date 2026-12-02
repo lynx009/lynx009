@@ -1,12 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="104" viewBox="0 0 1120 104" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">lynx009 — Code, ideas, and room to explore.</title>
-  <desc id="desc">Minimalist monochrome dark header banner with geometric lynx emblem.</desc>
-  <rect x="0.5" y="0.5" width="1119" height="103" rx="10" fill="#161B22" stroke="#30363D"/>
-  <g transform="translate(34, 32.8) scale(1.6)">
-    <path d="M4.4 2.9 8.9 7.1c1-.28 2-.42 3.1-.42s2.1.14 3.1.42l4.5-4.2.8 8.1 1.4 2.6-3.4 3.4L12 21.1 5.6 17l-3.4-3.4L3.6 11l.8-8.1Z" fill="#FFFFFF"/>
-  </g>
-  <text x="88" y="62" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.6">lynx009</text>
-  <line x1="236" y1="38" x2="236" y2="66" stroke="#30363D" stroke-width="1.2"/>
-  <text x="258" y="58" fill="#9198A1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400">Code, ideas, and room to explore.</text>
-  <text x="1082" y="56.5" text-anchor="end" fill="#6E7681" font-family="'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="12" letter-spacing="2.4">STAY CURIOUS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="216" viewBox="0 0 1120 216" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">lynx009 — Stay curious</title>
+  <desc id="desc">An editorial nameplate in forest green and terracotta, with abstract lines, a circle, and a typographic x.</desc>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" stroke="#3B5042" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="1119" height="215" rx="12" fill="#19251F" stroke="#3B5042"/>
+  <path d="M44 42H64" stroke="#E8A17B" stroke-width="2.5"/>
+  <text x="76" y="46.5" fill="#B1BEB0" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" letter-spacing="2">STAY CURIOUS</text>
+  <text x="42" y="138" fill="#F3F0E5" font-family="Georgia, 'Times New Roman', serif" font-size="86" font-weight="700" letter-spacing="-4.5">lynx<tspan fill="#E8A17B">009</tspan><tspan fill="#F3F0E5">.</tspan></text>
+  <text x="46" y="178" fill="#F3F0E5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="21">Code, ideas, and room to explore.</text>
+
+  <rect x="836" y="18" width="256" height="180" rx="8" fill="url(#grid)"/>
+  <circle cx="962" cy="106" r="66" fill="#24372C"/>
+  <path d="M898 52H932M898 52V86M1032 160H998M1032 160V126" stroke="#3B5042" stroke-width="1.8"/>
+  <path d="M914 152L1010 56" stroke="#E8A17B" stroke-width="1.8"/>
+  <text x="958" y="142" text-anchor="middle" fill="#F3F0E5" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-style="italic">x</text>
+  <circle cx="1018" cy="52" r="7.5" fill="#E8A17B"/>
+  <path d="M898 182H936M944 182H958" stroke="#E8A17B" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="1032" y="185" text-anchor="end" fill="#F3F0E5" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" letter-spacing="2.5">009</text>
 </svg>
