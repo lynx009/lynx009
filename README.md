@@ -3,19 +3,19 @@
   <img src="./assets/profile-banner.svg" alt="lynx009 — Stay curious. A typographic nameplate with abstract shapes in forest green and terracotta.">
 </picture>
 
-### Hi, I'm lynx009.
+## Hi, I'm lynx009.
 
 Student · <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mail-dark.svg"><img src="./assets/mail.svg" alt="Email" width="14" height="14" align="absmiddle"></picture> [bli065709@gmail.com](mailto:bli065709@gmail.com)
 
 [Interests](#interests) · [Open source](#open-source)
 
-### Interests
+## Interests
 
 `Agent Harness` · `Multi-agent` · `Evals` &nbsp;|&nbsp; `System Design` · `Observability`
 
-### Open source
+## Open source
 
-#### [Apache HertzBeat](https://github.com/apache/hertzbeat)
+### [Apache HertzBeat](https://github.com/apache/hertzbeat)
 
 PMC member & contributor
 
