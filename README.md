@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg">
-  <img src="./assets/profile-banner.svg" alt="lynx009 — Stay curious. A typographic nameplate with abstract shapes in forest green and terracotta.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg?v=2">
+  <img src="./assets/profile-banner.svg?v=2" alt="lynx009 — Stay curious. A typographic nameplate with abstract shapes in forest green and terracotta.">
 </picture>
 
 ## Hi, I'm lynx009.

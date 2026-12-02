@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="184" viewBox="0 0 1120 184" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">lynx009 — Stay curious</title>
-  <desc id="desc">An editorial monochrome dark nameplate with abstract lines, a circle, and a typographic x.</desc>
+  <desc id="desc">An editorial dark nameplate in crisp white and luminous blue, with abstract lines, a circle, and a typographic x.</desc>
   <defs>
     <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
       <path d="M20 0H0V20" stroke="#21262D" stroke-width="1"/>
     </pattern>
   </defs>
   <rect x="0.5" y="0.5" width="1119" height="183" rx="11" fill="#161B22" stroke="#30363D"/>
-  <path d="M40 36H59" stroke="#8B949E" stroke-width="2.4"/>
+  <path d="M40 36H59" stroke="#60A5FA" stroke-width="2.4"/>
   <text x="70" y="40.5" fill="#8B949E" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" letter-spacing="2">STAY CURIOUS</text>
-  <text x="38" y="118" fill="#F0F6FC" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="700" letter-spacing="-3.8">lynx<tspan fill="#8B949E">009</tspan><tspan fill="#F0F6FC">.</tspan></text>
-  <text x="42" y="153" fill="#9198A1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="18.5">Code, ideas, and room to explore.</text>
+  <text x="38" y="118" fill="#F0F6FC" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="700" letter-spacing="-3.8">lynx<tspan fill="#60A5FA">009</tspan><tspan fill="#F0F6FC">.</tspan></text>
+  <text x="42" y="153" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="18.5">Code, ideas, and room to explore.</text>
 
   <rect x="874" y="16" width="222" height="152" rx="7.5" fill="url(#grid)"/>
-  <circle cx="984" cy="90" r="55" fill="#1F2630"/>
+  <circle cx="984" cy="90" r="55" fill="#1B263B"/>
   <path d="M930 44H959M930 44V73M1042 136H1013M1042 136V107" stroke="#30363D" stroke-width="1.65"/>
-  <path d="M944 128L1024 48" stroke="#8B949E" stroke-width="1.65"/>
+  <path d="M944 128L1024 48" stroke="#60A5FA" stroke-width="1.65"/>
   <text x="980" y="120" text-anchor="middle" fill="#F0F6FC" font-family="Georgia, 'Times New Roman', serif" font-size="94" font-style="italic">x</text>
-  <circle cx="1031" cy="44" r="6.5" fill="#F0F6FC"/>
-  <path d="M930 154H962M969 154H981" stroke="#8B949E" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="1031" cy="44" r="6.5" fill="#60A5FA"/>
+  <path d="M930 154H962M969 154H981" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round"/>
   <text x="1042" y="157" text-anchor="end" fill="#F0F6FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" letter-spacing="2.2">009</text>
 </svg>
